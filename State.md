@@ -1,4 +1,3 @@
-# State
 
 **THIS IS THE [BIBLE](https://docs.brew.sh/Acceptable-Formulae) IN ORDER TO GET PRQL ON HOMEBREW** :eyes:
 
