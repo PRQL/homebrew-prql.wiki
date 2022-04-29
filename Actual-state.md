@@ -35,6 +35,8 @@ The actual solution to this will be done in GitHub Actions. The workflow would b
  1. A new release on prql/prql is made ---> Trigger a workflow `on: release` that send a `workflow_dispatch`.
  2. on prql/homebrew-prql ---> There's a workflow listening for the `workflow_dispatch` event.
 
+The summary of this solution can be follow on the issue: [#1 Versioning system](https://github.com/prql/homebrew-prql/issues/1)
+
 ## References
  [Homebrew for a Rust app](https://jldlaughlin.medium.com/how-does-homebrew-work-starring-rust-94ae5aa24552).
  
