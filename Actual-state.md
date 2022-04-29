@@ -33,7 +33,7 @@ It would be optimal that the formula automatically have the last    stable relea
 The actual solution to this will be done in GitHub Actions. The workflow would be like:
 
  1. A new release on prql/prql is made ---> Trigger a workflow `on: release` that send a `workflow_dispatch`.
- 2. on prql/homebrew-prql ---> There's a workflow listening for the `workflow_dispatch` event.
+ 2. on prql/homebrew-prql ---> There's a workflow listening for the `workflow_dispatch` event. This workflow would change the .tar URL and the version from the Formula
 
 The summary of this solution can be follow on the issue: [#1 Versioning system](https://github.com/prql/homebrew-prql/issues/1)
 
